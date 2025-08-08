@@ -1,0 +1,66 @@
+-------------- coffeCode; --------------
+• Paleta de Cores {
+   - Crema Latte: #F6F1EC - Background principal;
+   - Café com leite: #DCC7B8 - Bordas, linhas ou efeitos;
+   - Caramelo Claro: #C8A88E - Texto dos botões;
+   - Café Suave: #8B6F56 - Textos pequenos e cabeçalho;
+   - Cacau Gelado:  #5D473A - Textos principais.
+}
+
+• Fonte [
+    - League Spartan, Roboto;
+    - Código para aplicar: 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+]
+-----------------------------------------
+
+• Cabeçalho {
+    - Aplicar a imagem da semente e o nome da cafeteria;
+    - Aplicar uma cor de fundo;
+    - Adicionar as opçõe de navegação: Home, Sobre, Menu e Contato;
+    - Estilizar esse cabeçalho.
+}
+
+• Home {
+    - Adicionar uma imagem de fundo;
+    - Adicionar um texto grande do slogan;
+    - Adicionar em baixo, um parágrafo sobre
+      a importancia do café em um projeto de T.I;
+    - Adicionar um botão que leva para o menu;
+    - Estilizar a seção.
+}
+
+• Sobre nós {
+    - Adicionar uma imagem de fundo;
+    - Adicionar o título da seção;
+    - Criar uma div grande no meio da tela,
+      com uma imagem, e um texto sobre a
+      cafeteria.
+}
+
+• Menu {
+    - Adicionar uma cor de background;
+    - Adicionar o título da seção;
+    - Criar a divs de cada café, serão 3;
+    - Adicionar uma pequena imagem de cada um;
+    - Adicionar o título de cada: "Java Expresso",
+      "Swift Desnatado" e "CSS de Cacau";
+    - Adicionar um breve texto dos igredientes;
+    - Adicionar um botão dos preços, em dolár.
+}
+
+• Contato {
+    - Adicionar um título, "Conte-nos a sua experiência"
+    - Criar um formulário com, nome, email, e uma área de
+      texto, pedindo para contar a experiência do usuário
+      com o consumo dos cafés em seu projeto.
+    - Ao lado do formulário aplicar uma imagem da frente
+      da cafeteria, e a localização.
+}
+
+• Rodapé {
+    - Adicionar um texto de direitos autorais:
+      "Todos os direitos reservados - coffeeCode; - 2025".
+}

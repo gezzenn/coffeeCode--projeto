@@ -1,0 +1,439 @@
+/*#region regras importantes */
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3  {
+    font-family: League Spartan, cursive;
+    font-weight: bold;
+}
+
+p {
+    font-family: Montserrat, sans-serif;
+}
+
+body {
+    background-color: #49403a;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+/*#endregion*/
+
+/*#region cabeçalho */
+
+header {
+    width: 1500px;
+    margin: 0 auto;
+}
+
+header, 
+.title-header{
+    display: flex;
+    align-items: center;
+    background-color: #49403a;
+}
+
+.title-header img {
+    height: 90px;
+    margin-top: 18px;
+    margin-bottom: 18px;
+}
+
+.title-header h1 {
+    color: #c8a88e;
+    font-size: 32px;
+}
+
+.navbar {
+    justify-content: center;
+    margin: 0 auto
+}
+
+.navbar a {
+    display: inline-block;
+    color: #ddd6c7;
+    font-size: 34px;
+    text-decoration: none;
+    margin-right: 32px;
+    transition: transform 0.2s ease;
+    font-family: League Spartan, cursive;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    transform: scale(1.2);
+}
+
+.icons img {
+    height: 35px;
+    margin-left: 32px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.icons img:hover {
+    transform: scale(1.2);
+}
+/* #endregion */
+
+/*#region home*/
+#home {
+    background-image: url(./images/home-bg.png);
+    height: 850px;
+    margin: 0;
+    padding: 0;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 500;
+}
+
+.slogan-text {
+    width: 750px;
+    margin-left: 145px;
+    padding-top: 40px;
+    padding-left: 40px;
+    padding-bottom: 20px;
+    color: #49403a;
+    font-size: 4.2rem;
+}
+
+.paragraph {
+    width: 700px;
+    font-size: 1.8rem;
+    font-family: Montserrat, sans-serif;
+    margin-left: 190px;
+    color: #49403a;
+    padding-bottom: 40px;
+}
+
+.btn {
+    height: 80px;
+    width: 270px;
+    margin-left: 190px;
+    padding: 10px 5px;
+    padding-bottom: 20px;
+    font-size:40px;
+    background-color: #5d473a;
+    border-radius: 80px;
+}
+
+.btn a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #c8a88e;
+    font-family: League Spartan, cursive;
+    font-weight: bold;
+}
+
+/*#endregion*/
+
+/*#region sobre*/
+#about .content {
+    background-image: url(./images/about-bg.png);
+    height: 850px;
+    margin: 0;
+    padding: 0;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 500;
+}
+
+#about .title-about {
+    padding-top: 10px;
+}
+
+#about .title-about h2{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 4.2rem;
+    text-decoration: underline;
+    color: #c8a88e;
+}
+
+#about .container {
+    background-color: rgba(74, 64, 58, .7);
+    width: 1200px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    margin-top: 40px;
+    align-items: center;
+}
+
+#about .container img {
+    height: 100%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-right: 75px;
+}
+
+#about .paragraph-about{
+    width: 450px;
+    font-size: 1.50rem;
+    font-family: Montserrat, sans-serif;
+    color: #ddd6c7;
+    padding: 8px;
+}
+
+#about .paragraph-about p {
+    text-align: center;
+    max-width: 500px;
+    margin: 0 auto;
+    line-height: 1.5;
+}
+/*#endregion*/
+
+/*#region menu*/
+#menu .content {
+    background-image: url(images/menu-bg.png);
+    height: 920px;
+    margin: 0;
+    padding: 0;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 500;
+}
+
+#menu .title-menu {
+    padding-top: 10px;
+}
+
+#menu .title-menu h2{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 4.2rem;
+    color: #c8a88e;
+    text-decoration: underline;
+}
+
+#menu .container-extern {
+    background-color: rgba(74, 64, 58, .7);
+    width: 1200px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    margin-top: 40px;
+    align-items: center;
+    padding-bottom: 25px;
+}
+
+#menu .first-col-menu .container-intern, 
+#menu .second-col-menu .container-intern, 
+#menu .third-col-menu .container-intern{
+    background-color: #c8a88e;
+    border-radius: 20px;
+    padding: 10px;
+    margin-right: 50px;
+    margin-bottom: 25px;
+    margin-top: 25px;
+}
+
+#menu .first-col-menu h3, 
+#menu .second-col-menu h3, 
+#menu .third-col-menu h3{
+    text-align: center;
+    font-size: 1.8rem;
+    color: #5d473a;
+    margin-top: 15px;
+}
+
+#menu .first-col-menu .container-intern .paragraph-item, 
+#menu .second-col-menu .container-intern .paragraph-item, 
+#menu .third-col-menu .container-intern .paragraph-item{
+    text-align: center;
+    margin-top: 10px;
+    width: 300px;
+}
+
+#menu .first-col-menu .container-intern .paragraph-item p, 
+#menu .second-col-menu .container-intern .paragraph-item p, 
+#menu .third-col-menu .container-intern .paragraph-item p{
+    text-align: center;
+    max-width: 500px;
+    margin: 0 auto;
+    line-height: 1.5;
+    color: #e0e5e8;
+}
+
+#menu .first-col-menu .container-intern .image-item, 
+#menu .second-col-menu .container-intern .image-item, 
+#menu .third-col-menu .container-intern .image-item{
+    margin-left: 90px;
+}
+
+#menu .first-col-menu .container-intern .image-item img, 
+#menu .second-col-menu .container-intern .image-item img, 
+#menu .third-col-menu .container-intern .image-item img{
+    padding: 5px;
+    margin: 0;
+    width: 60%;
+    height: 60%;
+}
+
+#menu .first-col-menu .btn-buy, 
+#menu .second-col-menu .btn-buy, 
+#menu .third-col-menu .btn-buy{
+    background-color: #ddbe6d;
+    border-radius: 20px;
+    padding: 10px;
+    width: 100px;
+    margin-left: 115px;
+    margin-bottom: 25px;
+}
+#menu .first-col-menu .btn-buy a, 
+#menu .second-col-menu .btn-buy a, 
+#menu .third-col-menu .btn-buy a{
+    font-size: 1.5rem;
+    margin-left: 10px;
+    text-decoration: none;
+    color: #110e0c;
+    font-family: Montserrat, cursive;
+}
+/*#endregion*/
+
+/*#region contato*/
+#contact .content{
+    background-image: url(images/contact-bg.png);
+    height: 920px;
+    margin: 0;
+    padding: 0;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 500;
+}
+
+#contact .title-contact {
+    padding-top: 20px;
+}
+
+#contact .title-contact h2{
+    text-align: center;
+    font-size: 4.2rem;
+    margin-top: 20px;
+    color: #c8a88e;
+    text-decoration: underline;
+}
+
+#contact .container {
+    background-color: rgba(74, 64, 58, .7);
+    width: 1200px;
+    border-radius: 50px;
+    justify-content: center;
+    margin: 0 auto;
+    margin-top: 40px;
+    align-items: center;
+    padding-bottom: 25px;
+}
+
+#contact .title-container {
+    padding-top: 15px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#contact .title-container h3 {
+    font-size: 3.1rem;
+    color: #ddd6c7;
+}
+
+#contact .content-container {
+    display: flex;
+}
+
+#contact .content-container .paragraph-container {
+    margin-left: 25px;
+    width: 600px;
+}
+
+#contact .content-container .paragraph-container p {
+    text-align: center;
+    max-width: 500px;
+    margin: 0 auto;
+    line-height: 1.5;
+    font-size: 1.8rem;
+    color: #ddd6c7;
+}
+
+#contact .content-container .form {
+    margin-top: 35px;
+    margin-left: 15px;
+}
+
+#contact .content-container .form input {
+    width: 440px;
+    height: 60px;
+    margin-left: 15px;
+    margin-bottom: 10px;
+    padding: 15px;
+    background-color: #bab19d;
+    border: none;
+    border-radius: 20px;
+    font-family: Montserrat, sans-serif;
+}
+
+#contact .content-container .form textarea {
+    width: 440px;
+    height: 220px;
+    margin-left: 15px;
+    margin-bottom: 10px;
+    padding: 15px;
+    background-color: #bab19d;
+    border: none;
+    border-radius: 20px;
+    font-family: Montserrat, sans-serif;
+    resize: none;
+}
+
+#contact .content-container .form input:focus, 
+#contact .content-container .form textarea:focus {
+    outline: none;
+}
+
+#contact .content-container .form button {
+    width: 220px;
+    height: 55px;
+    margin-left: 110px;
+    border-radius: 20px;
+    border: none;
+    font-family: League Spartan, cursive;
+    font-size: 1.4rem;
+    background-color: #a38675;
+    color: #483e37;
+}
+
+/*#endregion*/
+
+/*#region rodapé*/
+footer .content-footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+footer .autoral-text{
+    text-align: center;
+    padding: 15px;
+    color: #bab19d;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+footer .social {
+    display: flex;
+    padding: 15px;
+    align-items: center;
+    margin-right: 50px;
+}
+
+footer .content-footer .social a img{
+    margin-left: 8px;
+    height: 24px;
+}
+/*#endregion*/
